@@ -38,10 +38,10 @@ print(mansAuto.atrums)
 
 #otra objekta automašīna izveide
 tavsAuto = Automasina("Ford","Ranger","melna")
-print(mansAuto.marka)
-print(mansAuto.modelis)
-print(mansAuto.krasa)
-print(mansAuto.atrums)
+print(tavsAuto.marka)
+print(tavsAuto.modelis)
+print(tavsAuto.krasa)
+print(tavsAuto.atrums)
 
 tavsAuto.atrums = 110
 print("Tavs Auto ātrums",tavsAuto.atrums)
