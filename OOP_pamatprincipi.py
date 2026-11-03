@@ -16,6 +16,16 @@ class Automasina: #objekta nosaukumu vienmēr sāksim ar lielu burtu
     #īpašība ar noklusējuma vērtību
         self.atrums = 0 
 
+    #Metode
+    def paatrinaaties(self):
+        self.atrums += 10
+
+    def paradit_inforamaciju(self):
+        print("Marka:",self.marka)
+        print("Modelis:",self.modelis)
+        print("Krasa:",self.krasa)
+
+
 #pirmā objekta automašīna izveide
 mansAuto = Automasina("Audi","A6","pelēka")
 print(mansAuto.marka)
@@ -36,3 +46,13 @@ print(mansAuto.atrums)
 tavsAuto.atrums = 110
 print("Tavs Auto ātrums",tavsAuto.atrums)
 print("Mans Auto ātrums",mansAuto.atrums)
+
+mansAuto.paatrinaaties()
+tavsAuto.paatrinaaties()
+print("Tavs Auto ātrums pēc paatrināšanas",tavsAuto.atrums)
+print("Mans Auto ātrums pēc paatrināšanas",mansAuto.atrums)
+
+mansAuto.paradit_inforamaciju()
+tavsAuto.paradit_inforamaciju()
+
+

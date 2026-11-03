@@ -6,20 +6,41 @@ class kontakts:
         self.uzvards = uzvards
         self.talrunis = talrunis
 
+#Izveidot metodi paradit_informaciju()
+    def paradit_inforamaciju(self):
+     print("Vārds:",self.vards)
+     print("Uzvards:",self.uzvards)
+     print("Tālrunis:",self.talrunis)
 
-kontakts_1 = kontakts("Sabīne","Bērziņa","20965723")
-print(kontakts_1.vards)
-print(kontakts_1.uzvards)
-print(kontakts_1.talrunis)
+#Izveidot metodi mainit_numuru()
+    def mainit_numuru(self, jaunsTalrunis):
+       self.talrunis = jaunsTalrunis
 
-kontakts_2 = kontakts("Nika","Auziņa","20320894")
-print(kontakts_1.vards)
-print(kontakts_1.uzvards)
-print(kontakts_1.talrunis)
 
-kontakts_1.talrunis = 26999999
-print(kontakts_1.vards, kontakts_1.uzvards, kontakts_1.talrunis)
-print(kontakts_2.vards, kontakts_2.uzvards, kontakts_2.talrunis)
+kontakts1 = kontakts("Sabīne","Bērziņa","20965723")
+print(kontakts1.vards)
+print(kontakts1.uzvards)
+print(kontakts1.talrunis)
+
+kontakts2 = kontakts("Nika","Auziņa","20320894")
+print(kontakts1.vards)
+print(kontakts1.uzvards)
+print(kontakts1.talrunis)
+
+kontakts1.talrunis = 26999999
+print(kontakts1.vards, kontakts1.uzvards, kontakts1.talrunis)
+print(kontakts2.vards, kontakts2.uzvards, kontakts2.talrunis)
+
+
+kontakts1.paradit_inforamaciju()
+kontakts2.paradit_inforamaciju()
+
+kontakts2.mainit_numuru("23456079")
+print(kontakts2.mainit_numuru)
+
+
+
+
 
 
 
