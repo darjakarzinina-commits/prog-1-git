@@ -1,0 +1,32 @@
+#01/12
+
+def linear_search(saraksts, meklejamais):
+    elementu_indeksi = []
+    salidzinajums = 0 
+    #Parbauda katru elementu pec kartas
+    for i in range(len(saraksts)):
+        salidzinajums += 1
+        
+        if saraksts[i] == meklejamais:
+            elementu_indeksi.append(i)
+            
+    print(f"salidzinājums: {salidzinajums}") 
+    return elementu_indeksi #nav atrasts
+      
+    
+skoleni = ["Anna", "Jānis", "Anna", "Laura", "Anna"]
+rezultats = linear_search(skoleni,"Līga")
+
+if len(rezultats) >0:
+    print(f"atrasts skolēns! Indeks: {rezultats}")
+else:
+    print("nav atrasts skolēns!")
+    
+    
+rezultats = linear_search(skoleni,"Anna")
+
+if rezultats != -1:
+    print(f"atrasts skolēns! Indeks: {rezultats}")
+else:
+    print("nav atrasts skolēns!")
+    
