@@ -1,0 +1,31 @@
+#08/12
+
+#Jāizveido funkcija def selection_sort(saraksts)
+
+
+#jāatkārto process, līdz viss saraksts ir sakārtots;
+#nedrīkst izmantot iebūvētās funkcijas sort() vai sorted();
+#jāatgriež sakārtotais saraksts vai jāsakārto tas.
+
+points = [1045, 1002, 1098, 1011, 1005]
+def selection_sort(saraksts):
+    skaits = len(saraksts) 
+
+    salidzinajumi = 0
+    apmainas = 0
+    
+
+    #jāatrod mazākais elements nesakārtotajā daļā;
+    for i in range(skaits):
+
+        min_indekss = i 
+        for j in range(i+1,skaits):
+            if saraksts[j] < saraksts[min_indekss]:
+                min_indekss = j
+
+        #jāapmaina tas ar pašreizējo pozīciju;
+        saraksts[i], saraksts[min_indekss] = saraksts[min_indekss],saraksts[i]
+
+    print("Sakārtots saraksts:",saraksts)
+
+selection_sort(points)
